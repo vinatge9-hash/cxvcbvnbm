@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Contact - Brew & Beans</title>
+  <meta name='description' content='Reach Brew & Beans with questions, reservations, or partnership inquiries.'>
+  <script src='https://cdn.tailwindcss.com'></script>
+  <!-- Font imports will be auto-processed -->
+</head>
+<body class='font-sans antialiased'>
+  <header>
+    <nav class='bg-white shadow-md'>
+      <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
+        <div class='flex justify-between items-center h-16'>
+          <a href='index.html' class='text-2xl font-bold text-[#3C2415]'>Brew & Beans</a>
+          <div class='hidden md:block'>
+            <div class='ml-10 flex items-baseline space-x-4'>
+              <a href='index.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Home</a>
+              <a href='about.html' class='text-sm font-medium text-gray-700 hover=text-[#3C2415]'>About</a>
+              <a href='menu.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Menu</a>
+              <a href='contact.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Contact</a>
+            </div>
+          </div>
+          <div class='md:hidden'>
+            <button id='mobile-menu-button' class='text-gray-700 hover:text-gray-900 focus:outline-none'>
+              <span class='sr-only'>Open Menu</span>
+              <svg class='h-6 w-6' fill='none' stroke='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6h16M4 12h16M4 18h16'></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id='mobile-menu' class='hidden md:hidden'>
+        <div class='px-2 pt-2 pb-3 space-y-1 sm:px-3'>
+          <a href='index.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Home</a>
+          <a href='about.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>About</a>
+          <a href='menu.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Menu</a>
+          <a href='contact.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class='relative min-h-screen bg-cover bg-center' style='background-image: url(https://images.pexels.com/photos/10283750/pexels-photo-10283750.jpeg?auto=compress&cs=tinysrgb&h=650&w=940);'>
+      <div class='absolute inset-0 bg-black opacity-40'></div>
+      <div class='relative z-10 max-w-4xl mx-auto px-4 text-center text-white py-40'>
+        <h1 class='text-4xl md:text-6xl font-extrabold mb-4'>Contact Us</h1>
+        <p class='text-xl md:text-2xl mb-6'>We'd love to hear from you. Reach out with any questions, reservations, or partnerships.</p>
+      </div>
+    </section>
+
+    <section class='py-12 bg-white'>
+      <div class='max-w-5xl mx-auto px-4'>
+        <div class='grid grid-cols-1 md:grid-cols-2 gap-6'>
+          <div class='bg-gray-50 p-6 rounded-lg shadow'>
+            <h2 class='text-xl font-semibold mb-2'>Locations</h2>
+            <p>456 Bean Avenue, Coffee District</p>
+            <p class='mt-2'>Phone: (555) 123-4567</p>
+            <p class='mt-2'>Email: hello@brewandbeans.example</p>
+          </div>
+          <form class='bg-gray-50 p-6 rounded-lg shadow' action='#' method='post'>
+            <div class='grid grid-cols-1 md:grid-cols-2 gap-4'>
+              <input class='w-full p-3 border border-gray-300 rounded' type='text' name='name' placeholder='Your Name' required>
+              <input class='w-full p-3 border border-gray-300 rounded' type='email' name='email' placeholder='Email' required>
+            </div>
+            <textarea class='w-full mt-4 p-3 border border-gray-300 rounded' name='message' rows='5' placeholder='Your Message' required></textarea>
+            <button class='mt-4 bg-[#3C2415] text-white px-4 py-2 rounded' type='submit'>Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class='bg-[#3C2415] text-white'>
+    <div class='max-w-7xl mx-auto px-4 py-12'>
+      <div class='grid grid-cols-1 md:grid-cols-4 gap-8'>
+        <div class='space-y-2'>
+          <h3 class='text-2xl font-bold text-[#D2B48C]'>Brew & Beans</h3>
+          <p class='text-gray-200'>Your neighborhood coffee haven, serving artisanal brews and fresh pastries daily.</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Address</h4>
+          <p class='text-gray-200'>456 Bean Avenue, Coffee District</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Hours</h4>
+          <p class='text-gray-200'>Mon-Fri: 6:30 AM - 8:00 PM</p>
+          <p class='text-gray-200'>Sat-Sun: 7:00 AM - 9:00 PM</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Links</h4>
+          <ul class='space-y-2'>
+            <li><a href='menu.html' class='text-gray-200 hover:text-[#D2B48C]'>Menu</a></li>
+            <li><a href='contact.html' class='text-gray-200 hover:text-[#D2B48C]'>Contact</a></li>
+            <li><a href='about.html' class='text-gray-200 hover:text-[#D2B48C]'>About</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class='border-gray-600 my-8 opacity-50'>
+      <div class='flex flex-col md:flex-row justify-between items-center'>
+        <p class='text-gray-400 text-sm'>© 2025 Brew & Beans. All rights reserved. Fair Trade Certified • Locally Roasted Since 2020</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-button')?.addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
