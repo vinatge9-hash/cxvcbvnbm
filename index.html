@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Brew & Beans - Freshly Roasted Coffee</title>
+  <meta name='description' content='Brew & Beans offers artisanal coffees, pastries, and a cozy vibe in the heart of the neighborhood. Visit us for your daily cup.'>
+  <script src='https://cdn.tailwindcss.com'></script>
+  <!-- Font imports will be auto-processed -->
+</head>
+<body class='font-sans antialiased'>
+  <!-- Header / Navigation -->
+  <header>
+    <nav class='bg-white shadow-md'>
+      <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
+        <div class='flex justify-between items-center h-16'>
+          <a href='index.html' class='text-2xl font-bold text-[#3C2415]'>Brew & Beans</a>
+          <div class='hidden md:block'>
+            <div class='ml-10 flex items-baseline space-x-4'>
+              <a href='index.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Home</a>
+              <a href='about.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>About</a>
+              <a href='menu.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Menu</a>
+              <a href='contact.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Contact</a>
+            </div>
+          </div>
+          <div class='md:hidden'>
+            <button id='mobile-menu-button' class='text-gray-700 hover:text-gray-900 focus:outline-none'>
+              <span class='sr-only'>Open Menu</span>
+              <svg class='h-6 w-6' fill='none' stroke='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6h16M4 12h16M4 18h16'></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id='mobile-menu' class='hidden md:hidden'>
+        <div class='px-2 pt-2 pb-3 space-y-1 sm:px-3'>
+          <a href='index.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Home</a>
+          <a href='about.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>About</a>
+          <a href='menu.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Menu</a>
+          <a href='contact.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: Background image with overlay -->
+    <section class='relative min-h-screen bg-cover bg-center' style='background-image: url(https://pixabay.com/get/ge4af26ebecec93cd9ec8cca07dae7a201efc9923c01b4f79d4bdb0fb395cdc59d920bf7feb94d4f3b3a314fe010f417035adbe88b9fb150c98f74c4f4a6f724b_640.jpg);'>
+      <div class='absolute inset-0 bg-black opacity-40'></div>
+      <div class='relative z-10 max-w-4xl mx-auto px-4 text-center text-white py-40'>
+        <h1 class='text-4xl md:text-6xl font-extrabold mb-4'>Brew & Beans</h1>
+        <p class='text-xl md:text-2xl mb-8'>Your neighborhood coffee haven, serving artisanal brews and fresh pastries daily.</p>
+        <div class='flex flex-wrap justify-center gap-4'>
+          <a href='menu.html' class='bg-[#D2B48C] text-[#3C2415] px-6 py-3 rounded-full font-semibold hover:bg-[#e2c29b] transition-colors duration-300'>View Menu</a>
+          <a href='contact.html' class='border-2 border-white text-white px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-[#3C2415] transition-colors duration-300'>Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id='about' class='py-16 bg-white'>
+      <div class='max-w-5xl mx-auto px-4'>
+        <h2 class='text-3xl font-bold text-[#3C2415] mb-4'>Our Story</h2>
+        <p class='text-gray-700 leading-relaxed'>Brew & Beans began as a small neighborhood cafe with a big dream: to deliver exceptional coffee, crafted pastries, and a welcoming space for the community. We source beans from local roasters and direct-trade farms, ensuring every cup tells a story from seed to sip. Our baristas are passionate artisans, dedicated to perfecting your experience with warm, friendly service in a cozy environment.</p>
+      </div>
+    </section>
+
+    <!-- Gallery Preview -->
+    <section id='gallery' class='py-12 bg-gray-50'>
+      <div class='max-w-5xl mx-auto px-4'>
+        <h2 class='text-2xl font-semibold text-[#3C2415] mb-6'>Gallery</h2>
+        <div class='grid grid-cols-1 md:grid-cols-3 gap-4'>
+          <img src='https://images.unsplash.com/photo-1713274789041-97ed68b0db22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHw1fHxsYXR0ZSUyMGFydCUyMGluJTIwY2VyYW1pYyUyMGN1cCUyMG9uJTIwd29vZGVuJTIwdGFibGV8ZW58MHwwfHx8MTc1ODcxOTc1Nnww&ixlib=rb-4.1.0&q=80&w=1080' alt='Latte art in a ceramic cup on a wooden table' class='w-full h-48 object-cover rounded-lg'>
+          <img src='https://pixabay.com/get/g550015774e59843ae74bd99bfbb85fc37f2eabe096178bb21b0e1ebb796175b94443b2a56302923e2197f35a95b962a0aec20e3c58c2a340dea9e411a0616690_640.jpg' alt='Assorted pastries displayed at a cozy cafe' class='w-full h-48 object-cover rounded-lg'>
+          <img src='https://pixabay.com/get/g80881de0b0ea7dbb80835e2407fdfea0669f0c6a66d9b7343c94ebac8db6ccddf3bd5c76686d4996c536132d795f89fc_640.jpg' alt='Barista pouring latte art behind an espresso machine' class='w-full h-48 object-cover rounded-lg'>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id='testimonials' class='py-12 bg-white'>
+      <div class='max-w-5xl mx-auto px-4'>
+        <h2 class='text-2xl font-semibold text-[#3C2415] mb-6'>What Our Guests Say</h2>
+        <div class='grid grid-cols-1 md:grid-cols-3 gap-6'>
+          <blockquote class='bg-gray-50 p-6 rounded-lg shadow'>
+            <p class='text-gray-800'>“The best cappuccino in town and a warm, welcoming vibe.”</p>
+            <footer class='mt-2 text-sm text-gray-600'>— Maya T.</footer>
+          </blockquote>
+          <blockquote class='bg-gray-50 p-6 rounded-lg shadow'>
+            <p class='text-gray-800'>“Amazing pastries and a perfect workspace to unwind.”</p>
+            <footer class='mt-2 text-sm text-gray-600'>— Alex R.</footer>
+          </blockquote>
+          <blockquote class='bg-gray-50 p-6 rounded-lg shadow'>
+            <p class='text-gray-800'>“Friendly staff, consistently great coffee. A neighborhood staple.”</p>
+            <footer class='mt-2 text-sm text-gray-600'>— Priya S.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA / Quick Contact -->
+    <section id='contact' class='py-12 bg-gray-100'>
+      <div class='max-w-5xl mx-auto px-4'>
+        <h2 class='text-2xl font-semibold text-[#3C2415] mb-6'>Visit or Reach Out</h2>
+        <p class='text-gray-700 mb-6'>Swing by our cafe at 456 Bean Avenue for your next cup or drop us a message below.</p>
+        <form class='grid grid-cols-1 md:grid-cols-2 gap-4' action='#' method='post'>
+          <input class='w-full p-3 border border-gray-300 rounded' type='text' name='name' placeholder='Your Name' required>
+          <input class='w-full p-3 border border-gray-300 rounded' type='email' name='email' placeholder='Email' required>
+          <textarea class='md:col-span-2 w-full p-3 border border-gray-300 rounded' name='message' rows='5' placeholder='Your Message' required></textarea>
+          <button class='md:col-span-2 bg-[#3C2415] text-white px-4 py-2 rounded' type='submit'>Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: Coffee Shop Footer (Category-Specific) -->
+  <footer class='bg-[#3C2415] text-white'>
+    <div class='max-w-7xl mx-auto px-4 py-12'>
+      <div class='grid grid-cols-1 md:grid-cols-4 gap-8'>
+        <div class='space-y-2'>
+          <h3 class='text-2xl font-bold text-[#D2B48C]'>Brew & Beans</h3>
+          <p class='text-gray-200'>Your neighborhood coffee haven, serving artisanal brews and fresh pastries daily.</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Address</h4>
+          <p class='text-gray-200'>456 Bean Avenue, Coffee District</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Hours</h4>
+          <p class='text-gray-200'>Mon-Fri: 6:30 AM - 8:00 PM</p>
+          <p class='text-gray-200'>Sat-Sun: 7:00 AM - 9:00 PM</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Quick Links</h4>
+          <ul class='space-y-2'>
+            <li><a href='menu.html' class='text-gray-200 hover:text-[#D2B48C]'>Coffee Menu</a></li>
+            <li><a href='contact.html' class='text-gray-200 hover:text-[#D2B48C]'>Loyalty Program</a></li>
+            <li><a href='#' class='text-gray-200 hover:text-[#D2B48C]'>Catering</a></li>
+            <li><a href='about.html' class='text-gray-200 hover:text-[#D2B48C]'>About</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class='border-gray-600 my-8 opacity-50'>
+      <div class='flex flex-col md:flex-row justify-between items-center'>
+        <p class='text-gray-400 text-sm'>© 2025 Brew & Beans. All rights reserved. Fair Trade Certified • Locally Roasted Since 2020</p>
+      </div>
+    </div>
+  </footer>
+
+  <script id='mobile-menu-script'>
+    document.getElementById('mobile-menu-button')?.addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
