@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>About - Brew & Beans</title>
+  <meta name='description' content='Learn about Brew & Beans, our commitment to quality coffee, and our community spirit.'>
+  <script src='https://cdn.tailwindcss.com'></script>
+  <!-- Font imports will be auto-processed -->
+</head>
+<body class='font-sans antialiased'>
+  <header>
+    <nav class='bg-white shadow-md'>
+      <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
+        <div class='flex justify-between items-center h-16'>
+          <a href='index.html' class='text-2xl font-bold text-[#3C2415]'>Brew & Beans</a>
+          <div class='hidden md:block'>
+            <div class='ml-10 flex items-baseline space-x-4'>
+              <a href='index.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Home</a>
+              <a href='about.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>About</a>
+              <a href='menu.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Menu</a>
+              <a href='contact.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Contact</a>
+            </div>
+          </div>
+          <div class='md:hidden'>
+            <button id='mobile-menu-button' class='text-gray-700 hover:text-gray-900 focus:outline-none'>
+              <span class='sr-only'>Open Menu</span>
+              <svg class='h-6 w-6' fill='none' stroke='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6h16M4 12h16M4 18h16'></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id='mobile-menu' class='hidden md:hidden'>
+        <div class='px-2 pt-2 pb-3 space-y-1 sm:px-3'>
+          <a href='index.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Home</a>
+          <a href='about.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>About</a>
+          <a href='menu.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Menu</a>
+          <a href='contact.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class='relative min-h-screen bg-cover bg-center' style='background-image: url(https://images.unsplash.com/photo-1679244552861-7cdba9484651?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwbGF3JTIwbGlicmFyeSUyMHdpdGglMjBib29rcyUyMGFuZCUyMGVsZWdhbnQlMjBvZmZpY2UlMjBzZXR0aW5nfGVufDB8MHx8fDE3NTg2NTAwMzZ8MA&ixlib=rb-4.1.0&q=80&w=1080);'>
+      <div class='absolute inset-0 bg-black opacity-40'></div>
+      <div class='relative z-10 max-w-4xl mx-auto px-4 text-center text-white py-40'>
+        <h1 class='text-4xl md:text-6xl font-extrabold mb-4'>Our Story</h1>
+        <p class='text-xl md:text-2xl mb-6'>Brew & Beans began as a small neighborhood cafe and grew into a beloved community space. We are committed to quality, sustainability, and connection with every cup we brew.</p>
+      </div>
+    </section>
+
+    <section class='py-12 bg-white'>
+      <div class='max-w-5xl mx-auto px-4'>
+        <h2 class='text-2xl font-semibold text-[#3C2415] mb-4'>Our Team & Values</h2>
+        <p class='text-gray-700 leading-relaxed'>From our baristas crafting perfect espresso to our bakers delivering flaky pastries, every member of Brew & Beans shares a passion for warm hospitality and thoughtful sourcing. We prioritize fair trade, environmental stewardship, and community involvement in everything we do.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class='bg-[#3C2415] text-white'>
+    <div class='max-w-7xl mx-auto px-4 py-12'>
+      <div class='grid grid-cols-1 md:grid-cols-4 gap-8'>
+        <div class='space-y-2'>
+          <h3 class='text-2xl font-bold text-[#D2B48C]'>Brew & Beans</h3>
+          <p class='text-gray-200'>Your neighborhood coffee haven, serving artisanal brews and fresh pastries daily.</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Address</h4>
+          <p class='text-gray-200'>456 Bean Avenue, Coffee District</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Hours</h4>
+          <p class='text-gray-200'>Mon-Fri: 6:30 AM - 8:00 PM</p>
+          <p class='text-gray-200'>Sat-Sun: 7:00 AM - 9:00 PM</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Links</h4>
+          <ul class='space-y-2'>
+            <li><a href='menu.html' class='text-gray-200 hover:text-[#D2B48C]'>Menu</a></li>
+            <li><a href='contact.html' class='text-gray-200 hover:text-[#D2B48C]'>Contact</a></li>
+            <li><a href='about.html' class='text-gray-200 hover:text-[#D2B48C]'>About</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class='border-gray-600 my-8 opacity-50'>
+      <div class='flex flex-col md:flex-row justify-between items-center'>
+        <p class='text-gray-400 text-sm'>© 2025 Brew & Beans. All rights reserved. Fair Trade Certified • Locally Roasted Since 2020</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-button')?.addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
