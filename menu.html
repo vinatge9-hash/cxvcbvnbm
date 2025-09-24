@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Menu - Brew & Beans</title>
+  <meta name='description' content='Explore Brew & Beans menu featuring espresso, handcrafted drinks, and fresh pastries.'>
+  <script src='https://cdn.tailwindcss.com'></script>
+  <!-- Font imports will be auto-processed -->
+</head>
+<body class='font-sans antialiased'>
+  <header>
+    <nav class='bg-white shadow-md'>
+      <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
+        <div class='flex justify-between items-center h-16'>
+          <a href='index.html' class='text-2xl font-bold text-[#3C2415]'>Brew & Beans</a>
+          <div class='hidden md:block'>
+            <div class='ml-10 flex items-baseline space-x-4'>
+              <a href='index.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Home</a>
+              <a href='about.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>About</a>
+              <a href='menu.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Menu</a>
+              <a href='contact.html' class='text-sm font-medium text-gray-700 hover:text-[#3C2415]'>Contact</a>
+            </div>
+          </div>
+          <div class='md:hidden'>
+            <button id='mobile-menu-button' class='text-gray-700 hover:text-gray-900 focus:outline-none'>
+              <span class='sr-only'>Open Menu</span>
+              <svg class='h-6 w-6' fill='none' stroke='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6h16M4 12h16M4 18h16'></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id='mobile-menu' class='hidden md:hidden'>
+        <div class='px-2 pt-2 pb-3 space-y-1 sm:px-3'>
+          <a href='index.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Home</a>
+          <a href='about.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>About</a>
+          <a href='menu.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Menu</a>
+          <a href='contact.html' class='block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-[#3C2415]'>Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class='relative min-h-screen bg-cover bg-center' style='background-image: url(https://images.unsplash.com/photo-1651569243854-f5f252f584b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwxMHx8ZWxlZ2FudCUyMGNhZmUlMjBpbnRlcmlvciUyMHdpdGglMjBkaXNwbGF5JTIwb2YlMjBkcmlua3N8ZW58MHwwfHx8MTc1ODcxOTc1OHww&ixlib=rb-4.1.0&q=80&w=1080);'>
+      <div class='absolute inset-0 bg-black opacity-40'></div>
+      <div class='relative z-10 max-w-4xl mx-auto px-4 text-center text-white py-40'>
+        <h1 class='text-4xl md:text-6xl font-extralight mb-4'>Menu</h1>
+        <p class='text-xl md:text-2xl mb-6'> handcrafted drinks, seasonal specials, and fresh pastries for every taste.</p>
+      </div>
+    </section>
+
+    <section class='py-12 bg-white'>
+      <div class='max-w-6xl mx-auto px-4'>
+        <div class='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'>
+          <div class='bg-white p-4 rounded-lg shadow'>
+            <img src='https://pixabay.com/get/gb845e92e73c14c11bb610af5e85b24dc5cfe62e5946d11795240eae00620f4e0ffd97ddd7ea6ecc1969d458f1b8625fc803b66dc88cc461dda12d54b81dc3c29_640.jpg' alt='Espresso shot in a small cup' class='w-full h-40 object-cover rounded mb-2'>
+            <h3 class='font-semibold'>Espresso</h3>
+            <p class='text-sm text-gray-600'>Rich, concentrated shot with intense flavor.</p>
+            <p class='mt-2 font-semibold text-[#3C2415]'>$2.50</p>
+          </div>
+          <div class='bg-white p-4 rounded-lg shadow'>
+            <img src='https://images.unsplash.com/photo-1684506449980-13e90f187693?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwyfHxsYXR0ZSUyMGluJTIwY3VwJTIwd2l0aCUyMGxhdHRlJTIwYXJ0fGVufDB8MHx8fDE3NTg3MTk3NTl8MA&ixlib=rb-4.1.0&q=80&w=1080' alt='Latte with latte art' class='w-full h-40 object-cover rounded mb-2'>
+            <h3 class='font-semibold'>Latte</h3>
+            <p class='text-sm text-gray-600'>Steamed milk with a smooth espresso base.</p>
+            <p class='mt-2 font-semibold text-[#3C2415]'>$4.50</p>
+          </div>
+          <div class='bg-white p-4 rounded-lg shadow'>
+            <img src='https://images.pexels.com/photos/6612735/pexels-photo-6612735.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' alt='Cappuccino topped with foamed milk' class='w-full h-40 object-cover rounded mb-2'>
+            <h3 class='font-semibold'>Cappuccino</h3>
+            <p class='text-sm text-gray-600'>Classic balance of espresso, steam milk, and foam.</p>
+            <p class='mt-2 font-semibold text-[#3C2415]'>$4.50</p>
+          </div>
+          <div class='bg-white p-4 rounded-lg shadow'>
+            <img src='https://images.pexels.com/photos/926361/pexels-photo-926361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' alt='Mocha with whipped cream' class='w-full h-40 object-cover rounded mb-2'>
+            <h3 class='font-semibold'>Mocha</h3>
+            <p class='text-sm text-gray-600'>Espresso-based drink with chocolate and whipped cream.</p>
+            <p class='mt-2 font-semibold text-[#3C2415]'>$5.00</p>
+          </div>
+          <div class='bg-white p-4 rounded-lg shadow'>
+            <img src='https://images.pexels.com/photos/6152268/pexels-photo-6152268.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' alt='Assorted pastries including croissant' class='w-full h-40 object-cover rounded mb-2'>
+            <h3 class='font-semibold'>Pastries</h3>
+            <p class='text-sm text-gray-600'>Buttery croissants, muffins, and seasonal sweets.</p>
+            <p class='mt-2 font-semibold text-[#3C2415]'>$3.50</p>
+          </div>
+          <div class='bg-white p-4 rounded-lg shadow'>
+            <img src='https://pixabay.com/get/gba83240f03c5083a652499733803e992096c02de9789e7a1d71311bcf798917337a7f7756c7b8bdf3686cba2fa6eee71_640.jpg' alt='Almond croissant' class='w-full h-40 object-cover rounded mb-2'>
+            <h3 class='font-semibold'>Almond Croissant</h3>
+            <p class='text-sm text-gray-600'>Buttery pastry filled with almond cream.</p>
+            <p class='mt-2 font-semibold text-[#3C2415]'>$3.75</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class='bg-[#3C2415] text-white'>
+    <div class='max-w-7xl mx-auto px-4 py-12'>
+      <div class='grid grid-cols-1 md:grid-cols-4 gap-8'>
+        <div class='space-y-2'>
+          <h3 class='text-2xl font-bold text-[#D2B48C]'>Brew & Beans</h3>
+          <p class='text-gray-200'>Your neighborhood coffee haven, serving artisanal brews and fresh pastries daily.</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Address</h4>
+          <p class='text-gray-200'>456 Bean Avenue, Coffee District</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Hours</h4>
+          <p class='text-gray-200'>Mon-Fri: 6:30 AM - 8:00 PM</p>
+          <p class='text-gray-200'>Sat-Sun: 7:00 AM - 9:00 PM</p>
+        </div>
+        <div>
+          <h4 class='font-semibold mb-2'>Links</h4>
+          <ul class='space-y-2'>
+            <li><a href='index.html' class='text-gray-200 hover:text-[#D2B48C]'>Home</a></li>
+            <li><a href='about.html' class='text-gray-200 hover:text-[#D2B48C]'>About</a></li>
+            <li><a href='menu.html' class='text-gray-200 hover:text-[#D2B48C]'>Menu</a></li>
+            <li><a href='contact.html' class='text-gray-200 hover:text-[#D2B48C]'>Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class='border-gray-600 my-8 opacity-50'>
+      <div class='flex flex-col md:flex-row justify-between items-center'>
+        <p class='text-gray-400 text-sm'>© 2025 Brew & Beans. All rights reserved. Fair Trade Certified • Locally Roasted Since 2020</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-button')?.addEventListener('click', function() {
+      const menu = document.getElementById('mobile-menu');
+      if (menu) menu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
